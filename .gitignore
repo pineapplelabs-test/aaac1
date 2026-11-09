@@ -1,0 +1,18 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Development screenshots and test renders
+/*.png
+/*.jpg
+/*.jpeg
+!assets/
+
+# Scratch & exploration files
+blank.html
+test_map*.html
+mccann_dump.html
+original_site.html
+main.js
+styles.css
+WhatsApp Image*.jpeg
